@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "gitCommitHash": "17f64cd168e5cf1f440d226e70c2d8699efeaeab",
+  "gitCommitHash": "9f28e43e452f4cdb65810af6c87b470ed4491c40",
   "message": "Gofixo 1.0.4 migration update",
   "patches": {
     "arm64-v8a": {
-      "version": "migrate-1000004-17f64cd168e5cf1f440d226e70c2d8699efeaeab",
-      "filename": "patch-1000004-17f64cd168e5cf1f440d226e70c2d8699efeaeab.zip",
-      "md5": "557115ef922d3004c4c4c3fe40d21d0d",
+      "version": "migrate-1000004-9f28e43e452f4cdb65810af6c87b470ed4491c40",
+      "filename": "patch-1000004-9f28e43e452f4cdb65810af6c87b470ed4491c40.zip",
+      "md5": "d3ada3c1a4b0a52f7818ab4b808fec95",
       "signature": "",
       "targetVersionCode": 1000004
     },
     "armeabi-v7a": {
-      "version": "migrate-1000004-17f64cd168e5cf1f440d226e70c2d8699efeaeab",
-      "filename": "patch-1000004-17f64cd168e5cf1f440d226e70c2d8699efeaeab.zip",
-      "md5": "557115ef922d3004c4c4c3fe40d21d0d",
+      "version": "migrate-1000004-9f28e43e452f4cdb65810af6c87b470ed4491c40",
+      "filename": "patch-1000004-9f28e43e452f4cdb65810af6c87b470ed4491c40.zip",
+      "md5": "d3ada3c1a4b0a52f7818ab4b808fec95",
       "signature": "",
       "targetVersionCode": 1000004
     },
     "x86_64": {
-      "version": "migrate-1000004-17f64cd168e5cf1f440d226e70c2d8699efeaeab",
-      "filename": "patch-1000004-17f64cd168e5cf1f440d226e70c2d8699efeaeab.zip",
-      "md5": "557115ef922d3004c4c4c3fe40d21d0d",
+      "version": "migrate-1000004-9f28e43e452f4cdb65810af6c87b470ed4491c40",
+      "filename": "patch-1000004-9f28e43e452f4cdb65810af6c87b470ed4491c40.zip",
+      "md5": "d3ada3c1a4b0a52f7818ab4b808fec95",
       "signature": "",
       "targetVersionCode": 1000004
     }
