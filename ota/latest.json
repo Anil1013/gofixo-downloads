@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "gitCommitHash": "17f64cd168e5cf1f440d226e70c2d8699efeaeab",
+  "gitCommitHash": "9f28e43e452f4cdb65810af6c87b470ed4491c40",
   "message": "Automatic Gofixo OTA update",
   "patches": {
     "arm64-v8a": {
-      "version": "ota-17f64cd168e5cf1f440d226e70c2d8699efeaeab",
-      "filename": "patch-17f64cd168e5cf1f440d226e70c2d8699efeaeab.zip",
-      "md5": "162fa000270ab090f9162eaf968908ed",
+      "version": "ota-9f28e43e452f4cdb65810af6c87b470ed4491c40",
+      "filename": "patch-9f28e43e452f4cdb65810af6c87b470ed4491c40.zip",
+      "md5": "eac1947a6975dbd94b4572abd4db73a5",
       "signature": "",
       "targetVersionCode": 1000051
     },
     "armeabi-v7a": {
-      "version": "ota-17f64cd168e5cf1f440d226e70c2d8699efeaeab",
-      "filename": "patch-17f64cd168e5cf1f440d226e70c2d8699efeaeab.zip",
-      "md5": "162fa000270ab090f9162eaf968908ed",
+      "version": "ota-9f28e43e452f4cdb65810af6c87b470ed4491c40",
+      "filename": "patch-9f28e43e452f4cdb65810af6c87b470ed4491c40.zip",
+      "md5": "eac1947a6975dbd94b4572abd4db73a5",
       "signature": "",
       "targetVersionCode": 1000051
     },
     "x86_64": {
-      "version": "ota-17f64cd168e5cf1f440d226e70c2d8699efeaeab",
-      "filename": "patch-17f64cd168e5cf1f440d226e70c2d8699efeaeab.zip",
-      "md5": "162fa000270ab090f9162eaf968908ed",
+      "version": "ota-9f28e43e452f4cdb65810af6c87b470ed4491c40",
+      "filename": "patch-9f28e43e452f4cdb65810af6c87b470ed4491c40.zip",
+      "md5": "eac1947a6975dbd94b4572abd4db73a5",
       "signature": "",
       "targetVersionCode": 1000051
     }
