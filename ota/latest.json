@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "gitCommitHash": "bc6594c147d73f30c2a38e5468910ebd27c95e2d",
+  "gitCommitHash": "dce3146267da401ba4da142a1f78dc9b6ec1f09f",
   "message": "Automatic Gofixo OTA update",
   "patches": {
     "arm64-v8a": {
-      "version": "ota-bc6594c147d73f30c2a38e5468910ebd27c95e2d",
-      "filename": "patch-bc6594c147d73f30c2a38e5468910ebd27c95e2d.zip",
-      "md5": "128d9d77eae17359934859bae4455916",
-      "signature": "tDf2Xci6GB/r6MMEvKmVip46eNnDXzMkwSCXtzZ9Q4ji/pc9SOYjpAcrGOhtTt+NsQIY9Nz5TRliafuYxKr7DQ==",
-      "targetVersionCode": 1000054
+      "version": "ota-dce3146267da401ba4da142a1f78dc9b6ec1f09f",
+      "filename": "patch-dce3146267da401ba4da142a1f78dc9b6ec1f09f.zip",
+      "md5": "3b3c81dd7bfd409aa1f181692bc36df4",
+      "signature": "raeqdJn6Cu0/UPlfgBXL9QmGs1HvJ6lKzdFCye05zWDruBx4POmaL7PEQ4rFc6RZvBnbJx88/ECziLTwYNsgAA==",
+      "targetVersionCode": 1000055
     },
     "armeabi-v7a": {
-      "version": "ota-bc6594c147d73f30c2a38e5468910ebd27c95e2d",
-      "filename": "patch-bc6594c147d73f30c2a38e5468910ebd27c95e2d.zip",
-      "md5": "128d9d77eae17359934859bae4455916",
-      "signature": "tDf2Xci6GB/r6MMEvKmVip46eNnDXzMkwSCXtzZ9Q4ji/pc9SOYjpAcrGOhtTt+NsQIY9Nz5TRliafuYxKr7DQ==",
-      "targetVersionCode": 1000054
+      "version": "ota-dce3146267da401ba4da142a1f78dc9b6ec1f09f",
+      "filename": "patch-dce3146267da401ba4da142a1f78dc9b6ec1f09f.zip",
+      "md5": "3b3c81dd7bfd409aa1f181692bc36df4",
+      "signature": "raeqdJn6Cu0/UPlfgBXL9QmGs1HvJ6lKzdFCye05zWDruBx4POmaL7PEQ4rFc6RZvBnbJx88/ECziLTwYNsgAA==",
+      "targetVersionCode": 1000055
     },
     "x86_64": {
-      "version": "ota-bc6594c147d73f30c2a38e5468910ebd27c95e2d",
-      "filename": "patch-bc6594c147d73f30c2a38e5468910ebd27c95e2d.zip",
-      "md5": "128d9d77eae17359934859bae4455916",
-      "signature": "tDf2Xci6GB/r6MMEvKmVip46eNnDXzMkwSCXtzZ9Q4ji/pc9SOYjpAcrGOhtTt+NsQIY9Nz5TRliafuYxKr7DQ==",
-      "targetVersionCode": 1000054
+      "version": "ota-dce3146267da401ba4da142a1f78dc9b6ec1f09f",
+      "filename": "patch-dce3146267da401ba4da142a1f78dc9b6ec1f09f.zip",
+      "md5": "3b3c81dd7bfd409aa1f181692bc36df4",
+      "signature": "raeqdJn6Cu0/UPlfgBXL9QmGs1HvJ6lKzdFCye05zWDruBx4POmaL7PEQ4rFc6RZvBnbJx88/ECziLTwYNsgAA==",
+      "targetVersionCode": 1000055
     }
   }
 }
