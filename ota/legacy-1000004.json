@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "gitCommitHash": "dce3146267da401ba4da142a1f78dc9b6ec1f09f",
+  "gitCommitHash": "9530a69d32b7e086cbed1ccdc5a504e15b88a1ab",
   "message": "Gofixo 1.0.4 migration update",
   "patches": {
     "arm64-v8a": {
-      "version": "migrate-1000004-dce3146267da401ba4da142a1f78dc9b6ec1f09f",
-      "filename": "patch-1000004-dce3146267da401ba4da142a1f78dc9b6ec1f09f.zip",
-      "md5": "f572c595fabbe5047094c9eba33cd418",
-      "signature": "tDUeJFpZQCZ9uXGSpDu5qkxcec6Y0mLEJLzQfod1lS2rzzzCpKIgEs7ZXaZBbn0RlqAqLCNNJZNfJKhs5UZhCg==",
+      "version": "migrate-1000004-9530a69d32b7e086cbed1ccdc5a504e15b88a1ab",
+      "filename": "patch-1000004-9530a69d32b7e086cbed1ccdc5a504e15b88a1ab.zip",
+      "md5": "0caf4bf64661aaf76afce4e195029b73",
+      "signature": "mdYgMosXqUkPTWOQGDUIEv4L1EuAyx9byQWawyv7Foi7x7JOwSWF4H61kv02AplbqzgW1+aopYF3w99+2lTJBw==",
       "targetVersionCode": 1000004
     },
     "armeabi-v7a": {
-      "version": "migrate-1000004-dce3146267da401ba4da142a1f78dc9b6ec1f09f",
-      "filename": "patch-1000004-dce3146267da401ba4da142a1f78dc9b6ec1f09f.zip",
-      "md5": "f572c595fabbe5047094c9eba33cd418",
-      "signature": "tDUeJFpZQCZ9uXGSpDu5qkxcec6Y0mLEJLzQfod1lS2rzzzCpKIgEs7ZXaZBbn0RlqAqLCNNJZNfJKhs5UZhCg==",
+      "version": "migrate-1000004-9530a69d32b7e086cbed1ccdc5a504e15b88a1ab",
+      "filename": "patch-1000004-9530a69d32b7e086cbed1ccdc5a504e15b88a1ab.zip",
+      "md5": "0caf4bf64661aaf76afce4e195029b73",
+      "signature": "mdYgMosXqUkPTWOQGDUIEv4L1EuAyx9byQWawyv7Foi7x7JOwSWF4H61kv02AplbqzgW1+aopYF3w99+2lTJBw==",
       "targetVersionCode": 1000004
     },
     "x86_64": {
-      "version": "migrate-1000004-dce3146267da401ba4da142a1f78dc9b6ec1f09f",
-      "filename": "patch-1000004-dce3146267da401ba4da142a1f78dc9b6ec1f09f.zip",
-      "md5": "f572c595fabbe5047094c9eba33cd418",
-      "signature": "tDUeJFpZQCZ9uXGSpDu5qkxcec6Y0mLEJLzQfod1lS2rzzzCpKIgEs7ZXaZBbn0RlqAqLCNNJZNfJKhs5UZhCg==",
+      "version": "migrate-1000004-9530a69d32b7e086cbed1ccdc5a504e15b88a1ab",
+      "filename": "patch-1000004-9530a69d32b7e086cbed1ccdc5a504e15b88a1ab.zip",
+      "md5": "0caf4bf64661aaf76afce4e195029b73",
+      "signature": "mdYgMosXqUkPTWOQGDUIEv4L1EuAyx9byQWawyv7Foi7x7JOwSWF4H61kv02AplbqzgW1+aopYF3w99+2lTJBw==",
       "targetVersionCode": 1000004
     }
   }
