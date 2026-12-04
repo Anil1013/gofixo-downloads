@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "gitCommitHash": "6a62b1558bef5adca5523e32de2bba02ec2f02b1",
+  "gitCommitHash": "32ada5f1103622702989f1020e8b56d368b580fd",
   "message": "Automatic Gofixo OTA update",
   "patches": {
     "arm64-v8a": {
-      "version": "ota-6a62b1558bef5adca5523e32de2bba02ec2f02b1",
-      "filename": "patch-6a62b1558bef5adca5523e32de2bba02ec2f02b1.zip",
-      "md5": "aeff9b76b67e94af336f8fef4b763042",
-      "signature": "",
-      "targetVersionCode": 1000051
+      "version": "ota-32ada5f1103622702989f1020e8b56d368b580fd",
+      "filename": "patch-32ada5f1103622702989f1020e8b56d368b580fd.zip",
+      "md5": "9b2ea6c809e6465f1dbc4b2e4a26fad5",
+      "signature": "A2dlsFbtYDhig6s/B9NxkRpBpTGjzhO6cxRSmt0GnLazqEvGAaN0AjjmlmeOnwOvWSSPF5gVqH0jAeeHB7XjBQ==",
+      "targetVersionCode": 1000054
     },
     "armeabi-v7a": {
-      "version": "ota-6a62b1558bef5adca5523e32de2bba02ec2f02b1",
-      "filename": "patch-6a62b1558bef5adca5523e32de2bba02ec2f02b1.zip",
-      "md5": "aeff9b76b67e94af336f8fef4b763042",
-      "signature": "",
-      "targetVersionCode": 1000051
+      "version": "ota-32ada5f1103622702989f1020e8b56d368b580fd",
+      "filename": "patch-32ada5f1103622702989f1020e8b56d368b580fd.zip",
+      "md5": "9b2ea6c809e6465f1dbc4b2e4a26fad5",
+      "signature": "A2dlsFbtYDhig6s/B9NxkRpBpTGjzhO6cxRSmt0GnLazqEvGAaN0AjjmlmeOnwOvWSSPF5gVqH0jAeeHB7XjBQ==",
+      "targetVersionCode": 1000054
     },
     "x86_64": {
-      "version": "ota-6a62b1558bef5adca5523e32de2bba02ec2f02b1",
-      "filename": "patch-6a62b1558bef5adca5523e32de2bba02ec2f02b1.zip",
-      "md5": "aeff9b76b67e94af336f8fef4b763042",
-      "signature": "",
-      "targetVersionCode": 1000051
+      "version": "ota-32ada5f1103622702989f1020e8b56d368b580fd",
+      "filename": "patch-32ada5f1103622702989f1020e8b56d368b580fd.zip",
+      "md5": "9b2ea6c809e6465f1dbc4b2e4a26fad5",
+      "signature": "A2dlsFbtYDhig6s/B9NxkRpBpTGjzhO6cxRSmt0GnLazqEvGAaN0AjjmlmeOnwOvWSSPF5gVqH0jAeeHB7XjBQ==",
+      "targetVersionCode": 1000054
     }
   }
 }
