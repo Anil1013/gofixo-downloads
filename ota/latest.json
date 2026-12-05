@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "gitCommitHash": "4774824d618893d06c8d3596f839ea8e33bccc29",
+  "gitCommitHash": "df061a825a0678199be150449531b4839069fac1",
   "message": "Automatic Gofixo OTA update",
   "patches": {
     "arm64-v8a": {
-      "version": "ota-4774824d618893d06c8d3596f839ea8e33bccc29",
-      "filename": "patch-4774824d618893d06c8d3596f839ea8e33bccc29.zip",
-      "md5": "692e6ed00befbf226d83cfd055f5533d",
-      "signature": "K6mRWH6XhntB6noaEQ/AWWaAAjSZ6rJ5gGkUiJBSzt9H9V+OO14R32pH2ubcdsAfkQ8avWt6jTT7wgycWIiJAw==",
+      "version": "ota-df061a825a0678199be150449531b4839069fac1",
+      "filename": "patch-df061a825a0678199be150449531b4839069fac1.zip",
+      "md5": "f0391915c77e3b22a960eec9c0fb14eb",
+      "signature": "vw41JQi7JYUPP6vDp5fDhV7DGu0exlGwTcOXDZp6p0UhZ4LyPULXT59/n9SBMzBG9JAD9/E3hyKs3fkf2XiTCg==",
       "targetVersionCode": 1000056
     },
     "armeabi-v7a": {
-      "version": "ota-4774824d618893d06c8d3596f839ea8e33bccc29",
-      "filename": "patch-4774824d618893d06c8d3596f839ea8e33bccc29.zip",
-      "md5": "692e6ed00befbf226d83cfd055f5533d",
-      "signature": "K6mRWH6XhntB6noaEQ/AWWaAAjSZ6rJ5gGkUiJBSzt9H9V+OO14R32pH2ubcdsAfkQ8avWt6jTT7wgycWIiJAw==",
+      "version": "ota-df061a825a0678199be150449531b4839069fac1",
+      "filename": "patch-df061a825a0678199be150449531b4839069fac1.zip",
+      "md5": "f0391915c77e3b22a960eec9c0fb14eb",
+      "signature": "vw41JQi7JYUPP6vDp5fDhV7DGu0exlGwTcOXDZp6p0UhZ4LyPULXT59/n9SBMzBG9JAD9/E3hyKs3fkf2XiTCg==",
       "targetVersionCode": 1000056
     },
     "x86_64": {
-      "version": "ota-4774824d618893d06c8d3596f839ea8e33bccc29",
-      "filename": "patch-4774824d618893d06c8d3596f839ea8e33bccc29.zip",
-      "md5": "692e6ed00befbf226d83cfd055f5533d",
-      "signature": "K6mRWH6XhntB6noaEQ/AWWaAAjSZ6rJ5gGkUiJBSzt9H9V+OO14R32pH2ubcdsAfkQ8avWt6jTT7wgycWIiJAw==",
+      "version": "ota-df061a825a0678199be150449531b4839069fac1",
+      "filename": "patch-df061a825a0678199be150449531b4839069fac1.zip",
+      "md5": "f0391915c77e3b22a960eec9c0fb14eb",
+      "signature": "vw41JQi7JYUPP6vDp5fDhV7DGu0exlGwTcOXDZp6p0UhZ4LyPULXT59/n9SBMzBG9JAD9/E3hyKs3fkf2XiTCg==",
       "targetVersionCode": 1000056
     }
   }
